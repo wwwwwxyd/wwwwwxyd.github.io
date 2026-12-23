@@ -1,0 +1,101 @@
+.page {
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0 0 8px;
+  font-size: 2rem;
+  font-weight: 600;
+}
+
+.lead {
+  margin: 0;
+  color: var(--t-2);
+}
+
+.githubLink {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  margin-top: 4px;
+  border-radius: 8px;
+  color: var(--t-2);
+}
+
+.githubLink:hover {
+  background: var(--b-3);
+  color: var(--t-1);
+}
+
+.githubIcon {
+  width: 22px;
+  height: 22px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 96px;
+  padding: 18px 20px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--b-1);
+  color: inherit;
+}
+
+a.card {
+  cursor: pointer;
+}
+
+a.card:hover {
+  border-color: var(--b-4);
+}
+
+.cardBody {
+  flex: 1;
+  min-width: 0;
+}
+
+.cardTitle {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.cardText {
+  margin: 0;
+  color: var(--t-2);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.cardIcon {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  color: var(--t-2);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,46 @@
+.switch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 52px;
+  padding: 6px 12px;
+  border: 1px solid var(--border-2);
+  border-radius: 999px;
+  background: #334155;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+.switch:hover {
+  color: #fff;
+  filter: brightness(1.08);
+}
+
+.switch:focus-visible {
+  outline: 2px solid var(--active);
+  outline-offset: 1px;
+}
+
+.themeLight,
+.themeDark {
+  display: none;
+}
+
+:global(html[data-theme="light"]) .themeLight,
+:global(html:not([data-theme])) .themeLight,
+:global(html[data-theme="dark"]) .themeDark {
+  display: inline;
+}
+
+@media (prefers-color-scheme: dark) {
+  :global(html:not([data-theme])) .themeLight {
+    display: none;
+  }
+
+  :global(html:not([data-theme])) .themeDark {
+    display: inline;
+  }
+}

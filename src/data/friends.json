@@ -1,0 +1,11 @@
+[
+  {
+    "name": { "zh": "示例站点", "en": "Example Site" },
+    "url": "https://example.com",
+    "text": {
+      "zh": "把这里换成分享名称、简介和地址。",
+      "en": "Replace this with the share name, description, and URL."
+    },
+    "alive": true
+  }
+]
